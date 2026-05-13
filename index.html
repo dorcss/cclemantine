@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Clementine 🤍</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom, #fff0f5, #ffe6f0);
+            overflow-x: hidden;
+            color: #444;
+        }
+
+        /* FLOATING HEARTS */
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            color: #ff4d88;
+            font-size: 18px;
+            animation: floatUp linear infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes floatUp {
+            from {
+                transform: translateY(0);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(-120vh);
+                opacity: 1;
+            }
+        }
+
+        section {
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            text-align: center;
+        }
+
+        h1,
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #c2185b;
+        }
+
+        h1 {
+            font-size: 48px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.7;
+            max-width: 750px;
+            margin: 12px auto;
+        }
+
+        /* HERO */
+        .hero-card {
+            background: #fff0f8;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+        }
+
+        /* IMAGES */
+        img {
+            width: 100%;
+            border-radius: 25px;
+            margin-top: 20px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        /* GRID BOXES */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .box {
+            background: #ffe6f0;
+            padding: 15px;
+            border-radius: 15px;
+            color: #c2185b;
+            font-weight: 500;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #c2185b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MUSIC (MP4 SUPPORT) -->
+    <audio id="bgMusic" loop>
+        <source src="soft_music.mp4" type="audio/mp4">
+    </audio>
+
+    <script>
+        window.addEventListener("click", function () {
+            let music = document.getElementById("bgMusic");
+            if (music.paused) music.play();
+        });
+    </script>
+
+    <!-- FLOATING HEARTS -->
+    <script>
+        for (let i = 0; i < 25; i++) {
+            let heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.fontSize = Math.random() * 20 + 10 + "px";
+            heart.style.animationDuration = (Math.random() * 5 + 5) + "s";
+            document.body.appendChild(heart);
+        }
+    </script>
+
+    <!-- HERO -->
+    <section>
+        <div class="container hero-card">
+            <h1>Dear Clementine 🤍</h1>
+            <p>This little space is made just for you — to remind you how special you are. This small space on the
+                internet was created just for you, Clementine, as a gentle reminder of how truly special you are. Every
+                word written here carries appreciation, care, and gratitude for the person you are and the way you exist
+                in the lives of others. You bring a quiet kind of light that may not always be noticed, but it is deeply
+                felt—through your kindness, your presence, and the way you make moments feel softer and more peaceful.
+                You are the kind of person who leaves a lasting impression without even trying, and that is something
+                rare and beautiful.</p>
+        </div>
+    </section>
+
+    <!-- IMAGE 1 -->
+    <section>
+        <div class="container">
+            <img src="a.jpeg">
+        </div>
+    </section>
+
+    <!-- MESSAGE -->
+    <section>
+        <div class="container hero-card">
+            <h2>Why You Mean So Much</h2>
+            <p>You are rare, kind, and full of light. Being around you feels peaceful and real.</p>
+            <p>I will always appreciate the person you are. I hope whenever you read this, you remember that you are
+                valued far more than you realize and appreciated more than words can fully express. Life may not always
+                show people their worth clearly, but I hope this reminds you that you are enough exactly as you are,
+                without needing to change for anyone. You deserve happiness, peace, and all the good things that come
+                your way, not because of what you do, but because of who you are. This is your little place of warmth
+                and appreciation, made with genuine care just for you.</p>
+        </div>
+    </section>
+
+    <!-- IMAGE 2 -->
+    <section>
+        <div class="container">
+            <img src="b.jpeg">
+        </div>
+    </section>
+
+    <!-- EXTRA PARAGRAPH -->
+    <section>
+        <div class="container hero-card">
+            <h2>A Little Reminder</h2>
+            <p>You are enough just as you are. You are valued more than you know.</p>
+        </div>
+    </section>
+
+    <!-- IMAGE 3 -->
+    <section>
+        <div class="container">
+            <img src="c.jpeg">
+        </div>
+    </section>
+
+    <!-- BOXES -->
+    <section>
+        <div class="container">
+            <h2>WhoYou Are</h2>
+            <div class="grid">
+                <div class="box">Kind 🤍</div>
+                <div class="box">Beautiful ✨</div>
+                <div class="box">Strong 🌸</div>
+                <div class="box">Caring 💕</div>
+                <div class="box">Amazing 💖</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        Printedlove_mag 🤍
+    </footer>
+
+</body>
+
+</html>
